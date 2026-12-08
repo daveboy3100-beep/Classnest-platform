@@ -1,4 +1,34 @@
 
+:root {
+  /* ClassNest brand colours */
+  --primary: #2457a7;
+  --primary-dark: #173d78;
+  --primary-light: #eaf1fc;
+
+  /* Neutral colours */
+  --navy: #14243b;
+  --text: #26364d;
+  --muted: #7b8798;
+  --background: #f5f7fb;
+  --surface: #ffffff;
+  --border: #e8edf4;
+
+  /* Status colours */
+  --success: #16865b;
+  --warning: #d99526;
+  --danger: #d64b4b;
+
+  /* Layout */
+  --sidebar-width: 250px;
+  --header-height: 72px;
+
+  /* Shape and depth */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow: 0 4px 20px rgba(20, 36, 59, 0.05);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,9 +36,28 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fc;
-  color: #172b4d;
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .app {
@@ -19,7 +68,7 @@ body {
 .logo {
   font-size: 24px;
   font-weight: 800;
-  color: #123d73;
+  color: var(--primary-dark);
 }
 
 .welcome {
@@ -29,20 +78,21 @@ body {
 }
 
 .eyebrow {
-  color: #3978c5;
+  color: var(--primary);
   font-size: 12px;
-  font-weight: bold;
+  font-weight: 700;
   letter-spacing: 2px;
   margin-bottom: 20px;
 }
 
 .welcome h1 {
   font-size: 42px;
+  color: var(--navy);
   margin-bottom: 18px;
 }
 
 .welcome > p:not(.eyebrow) {
-  color: #64748b;
+  color: var(--muted);
   font-size: 17px;
   line-height: 1.7;
 }
@@ -52,10 +102,10 @@ body {
   margin-top: 28px;
   padding: 12px 20px;
   border-radius: 30px;
-  background: #e0edff;
-  color: #245da0;
+  background: var(--primary-light);
+  color: var(--primary);
   font-size: 14px;
-  font-weight: bold;
+  font-weight: 700;
 }
 
 @media (max-width: 600px) {
@@ -70,4 +120,4 @@ body {
   .welcome h1 {
     font-size: 32px;
   }
-  }
+}

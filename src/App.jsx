@@ -1,20 +1,14 @@
 
+import AppLayout from "./components/AppLayout.jsx";
+import Dashboard from "./pages/Dashboard.jsx";
+
 function App() {
   return (
-    <main className="app">
-      <div className="logo">ClassNest</div>
-
-      <section className="welcome">
-        <p className="eyebrow">YOUR ACADEMIC WORKSPACE</p>
-        <h1>Welcome to ClassNest.</h1>
-        <p>
-          Your space to learn, organise, collaborate,
-          and achieve more.
-        </p>
-        <span className="status">Your foundation is ready.</span>
-      </section>
-    </main>
+    <AppLayout>
+      <Dashboard />
+    </AppLayout>
   );
 }
 
 export default App;
+
